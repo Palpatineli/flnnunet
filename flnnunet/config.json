@@ -1,0 +1,8 @@
+{
+    "dataset_name_or_id" = "550",
+    "configuration" = "3d_fullres",
+    "fold" = "all",
+    "trainer" = "nnUNetTrainerNoMirroring",
+    "plan" = "resEncM25",
+    "is_continue" = true
+}
